@@ -1,0 +1,172 @@
+/* For Custom Font */
+@font-face {
+    font-family: customFont;
+    src: url(Inter/static/Inter_18pt-SemiBold.ttf);
+}
+
+@font-face {
+    font-family: smallcustomFont;
+    src: url(Inter/static/Inter_18pt-Regular.ttf);
+}
+
+/* CSS for Header */
+.logo {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    font-family: customFont;
+    font-size:32px;
+    margin: 25px;
+}
+
+.side {
+    font-size: xx-large;
+    align-content: center;        
+}
+
+.button {
+    height: 4rem;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    width: max-content;
+    font-family: customFont;
+    font-size: 32px;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+}
+
+.button:hover {
+    opacity: 75%;
+}
+
+/* CSS for Body*/
+.scale {
+    display: flex;
+    justify-content: space-between;
+}
+
+.body {
+    margin: 25px;
+    max-width: fit-content;
+    font-family: smallcustomFont;
+}
+
+.title {
+    font-weight: bolder;
+    font-size: 42px;
+}
+
+.content {
+    opacity: 50%;
+    margin-top: 15px;
+    font-size: 36px; 
+    font-family: customFont;
+    font-weight: normal;
+}
+
+.image {
+    width: 325px;
+    height: 325px;
+}
+
+@media (max-width: 1000px) {
+    .image {
+        display: none;
+    }
+}
+
+/* CSS for Listing */
+.listingbox {
+    display: grid;
+    margin-left: 25px;
+    margin-right: 25px;
+    gap: 15px;
+}
+    
+.box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 500px;
+    font-size: 28px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+.listingbutton {
+    margin: 25px;
+    font-family: customFont;
+    font-size: large;
+}
+
+.listingbutton:hover {
+    opacity: 75%;
+}
+
+.listingimage {
+    width: 128px;
+    height: max-content
+}
+
+@media (max-width:750px) {
+    .listingbox {
+        grid-template-columns: repeat(1,1fr);
+    }
+}
+
+@media (min-width:751px) {
+    .listingbox {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media (min-width: 1000px) {
+    .listingbox {
+        grid-template-columns: repeat(3,1fr);
+    }
+
+    .title {
+        font-weight: bolder;
+        font-size: xx-large;
+    } 
+
+    .content {
+        font-size: 25px;
+        max-width: 535px;
+    }
+
+    .logo {
+        font-size: x-large;
+    }
+
+    .button {
+        font-size: large;
+        height: 2.5rem;
+    }
+    
+    .box {
+        font-size: unset;
+    }
+
+    .side {
+        font-size: medium;
+    }
+}
+
+@media (min-width: 1500px) {
+    .listingbox {
+        grid-template-columns: repeat(3,1fr);
+    }
+    
+    html {
+        margin-left: 150px;
+        margin-right: 150px;
+    }
+}
+
+/* CSS for Login Box */
+.loginbox {
+    width: 385px;
+    height: 25px;
+}
